@@ -1,4 +1,4 @@
-
+* 1. 
 
 
 Tomcat 的请求处理机制是通过一系列组件来协同工作的，包括连接器（Connector）、请求处理器（Request Processor） 和 Servlet 容器（Servlet Container）。其主要流程如下：
@@ -14,7 +14,7 @@ Tomcat 的请求处理机制是通过一系列组件来协同工作的，包括�
 java
 复制代码
 '''
-import java.io.*;
+    import java.io.*;
 import java.net.ServerSocket;
 import java.net.Socket;
 import java.util.HashMap;
