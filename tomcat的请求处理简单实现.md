@@ -71,6 +71,7 @@ out.flush();
 
 java
 复制代码
+
 import java.io.BufferedWriter;
 import java.io.IOException;
 // Base Servlet class
@@ -86,6 +87,7 @@ class HelloServlet extends SimpleServlet {
         out.write("<html><body><h1>Hello, this is the HelloServlet!</h1></body></html>");
     }
 }
+'''
 // Servlet that handles /bye requests
 class ByeServlet extends SimpleServlet {
     @Override
@@ -95,6 +97,11 @@ class ByeServlet extends SimpleServlet {
         out.write("<html><body><h1>Goodbye from the ByeServlet!</h1></body></html>");
     }
 }
+'''
+
+
+
+
 2. 运行流程解释
 	1. 启动服务器：
 		○ 服务器启动后，在 8080 端口上监听 HTTP 请求。
