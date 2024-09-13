@@ -71,8 +71,7 @@ private void extractWarFile(Path warFile) throws IOException {
 ```
 2. 解压 WAR 包
 
-java
-复制代码
+```
 import java.io.*;
 import java.util.zip.*;
 public class WarExtractor {
@@ -98,6 +97,7 @@ public static void extractWarFile(File warFile, File destDir) throws IOException
         }
     }
 }
+```
 3. 主程序
 
 ```
@@ -117,7 +117,7 @@ public class Main {
     }
 }
 ```
-热加载机制
+### 热加载机制
     1. 检测变化：定期检查应用的状态，例如使用文件系统监视器检测文件的变化。
     2. 重新加载：在应用程序检测到 WAR 包更新时，可以重新加载应用或重新启动服务器，以应用新的更改。
 注意事项
