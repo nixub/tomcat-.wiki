@@ -1,5 +1,3 @@
-* 1. 
-
 
 Tomcat 的请求处理机制是通过一系列组件来协同工作的，包括连接器（Connector）、请求处理器（Request Processor） 和 Servlet 容器（Servlet Container）。其主要流程如下：
 	1. 连接器（Connector）：Tomcat 接收到 HTTP 请求，并将请求信息封装成 HttpServletRequest 和 HttpServletResponse 对象。
@@ -11,10 +9,8 @@ Tomcat 的请求处理机制是通过一系列组件来协同工作的，包括�
 1.1 创建一个简单的 HTTP Server
 这部分模拟了 Tomcat 监听客户端请求的功能。
 
-java
-复制代码
-'''
-    import java.io.*;
+```java
+import java.io.*;
 import java.net.ServerSocket;
 import java.net.Socket;
 import java.util.HashMap;
@@ -67,13 +63,14 @@ if (servlet != null) {
 out.flush();
     }
 }
-'''
+```
+
+
+
 1.2 创建一个简化版的 Servlet 类
 这个类模拟了 Tomcat 中 HttpServlet 的行为，处理具体的业务逻辑。
 
-java
-复制代码
-
+```java
 import java.io.BufferedWriter;
 import java.io.IOException;
 // Base Servlet class
@@ -99,10 +96,7 @@ class ByeServlet extends SimpleServlet {
         out.write("<html><body><h1>Goodbye from the ByeServlet!</h1></body></html>");
     }
 }
-'''
-
-
-
+```
 
 2. 运行流程解释
 	1. 启动服务器：
@@ -133,7 +127,3 @@ class ByeServlet extends SimpleServlet {
 	• 通过 Socket 监听客户端请求。
 	• 将请求映射到相应的 Servlet。
 	• Servlet 处理请求并生成响应。
-
-
-
-4o
