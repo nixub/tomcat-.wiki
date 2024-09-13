@@ -13,6 +13,7 @@ Tomcat 的请求处理机制是通过一系列组件来协同工作的，包括�
 
 java
 复制代码
+'''
 import java.io.*;
 import java.net.ServerSocket;
 import java.net.Socket;
@@ -66,6 +67,7 @@ if (servlet != null) {
 out.flush();
     }
 }
+'''
 1.2 创建一个简化版的 Servlet 类
 这个类模拟了 Tomcat 中 HttpServlet 的行为，处理具体的业务逻辑。
 
